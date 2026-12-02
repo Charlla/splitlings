@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import JsonLd from '@/components/JsonLd'
+import TrackBeacon from '@/components/TrackBeacon'
 import {
   SITE_URL,
   SITE_NAME,
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className="h-full">
       <body className="h-full">
         <JsonLd data={organizationJsonLd} />
+        <TrackBeacon slug="splitlings" />
         {children}
       </body>
     </html>
