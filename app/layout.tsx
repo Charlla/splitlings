@@ -1,9 +1,9 @@
+import Script from 'next/script'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import JsonLd from '@/components/JsonLd'
 import TrackBeacon from '@/components/TrackBeacon'
 import {
-import Script from 'next/script'
   SITE_URL,
   SITE_NAME,
   SITE_TAGLINE,
