@@ -593,6 +593,14 @@ export default function SplitlingsCanvas({
             >
               Leaderboard
             </NeonButton>
+            <NeonButton
+              variant="ghost"
+              size="md"
+              fullWidth
+              onClick={() => (window as Window & { chaiReport?: { open: () => void } }).chaiReport?.open()}
+            >
+              Report a problem
+            </NeonButton>
           </>
         }
       />
