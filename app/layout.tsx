@@ -1,3 +1,4 @@
+import Script from 'next/script'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import JsonLd from '@/components/JsonLd'
@@ -64,6 +65,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={organizationJsonLd} />
         <TrackBeacon slug="splitlings" />
         {children}
+        {/* CHAI report button. The key is a public app id, not a secret. */}
+        <Script
+          src="https://chai.botandbotty.com/api/intake/widget.js"
+          data-app="splitlings"
+          data-key="ik_220ac0c02ba09fb888cf9c39"
+          data-version={process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7) ?? ""}
+          data-hide="/game"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   )
